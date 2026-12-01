@@ -245,15 +245,15 @@ body.locked .wrap{filter:blur(6px);pointer-events:none;user-select:none}
 const DATA = {
  "meta": {
   "sample": false,
-  "generated": "2026-11-30 08:50",
+  "generated": "2026-12-01 07:00",
   "pilot_start": "2026-09-08",
   "full_dial_start": "2026-09-22",
   "pre_start": "2026-07-13",
   "start_note": "Pars went live Tuesday 9/8; the week of 9/7 counts 9/8 to 9/13 only (Labor Day Monday excluded from both arms).",
   "freshness": {
-   "orders": "2026-11-30",
-   "invoices": "2026-11-30",
-   "pos": "2026-11-29"
+   "orders": "2026-12-01",
+   "invoices": "2026-12-01",
+   "pos": "2026-11-30"
   },
   "n_test": 37,
   "n_ctl": 19,
@@ -275,7 +275,7 @@ const DATA = {
    "2026-11-23"
   ],
   "eval_label": "full dial",
-  "inprogress_week": null,
+  "inprogress_week": "2026-11-30",
   "pre_weeks_used": [
    "2026-07-13",
    "2026-07-20",
@@ -1110,7 +1110,7 @@ const DATA = {
     "sod": 0.877,
     "som": 0.0,
     "units": 1053.886,
-    "bev": 573.211,
+    "bev": 573.219,
     "tkt": 10.029,
     "usd": 93.706,
     "otherbak": 42.237,
@@ -1121,6 +1121,46 @@ const DATA = {
     "drift": 22.96,
     "drift_d": 48.12,
     "drift_m": 8.65
+   }
+  },
+  {
+   "wk": "2026-11-30",
+   "phase": "100",
+   "test": {
+    "dw": 23.87,
+    "mw": 31.473,
+    "sod": 0.0,
+    "som": 5.405,
+    "units": 649.054,
+    "bev": 494.216,
+    "tkt": 7.689,
+    "usd": 52.004,
+    "otherbak": 36.108,
+    "override": 1.727,
+    "stores": 37,
+    "store_days": 37,
+    "days": 1.0,
+    "cut": -13.45,
+    "cut_d": -9.9,
+    "cut_m": -15.42
+   },
+   "ctl": {
+    "dw": 21.655,
+    "mw": 23.845,
+    "sod": 0.0,
+    "som": 5.263,
+    "units": 776.684,
+    "bev": 554.632,
+    "tkt": 7.645,
+    "usd": 49.343,
+    "otherbak": 43.368,
+    "override": 0.03,
+    "stores": 19,
+    "store_days": 19,
+    "days": 1.0,
+    "drift": -13.02,
+    "drift_d": -8.41,
+    "drift_m": -15.65
    }
   }
  ],
